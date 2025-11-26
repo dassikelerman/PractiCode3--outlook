@@ -1,0 +1,151 @@
+/* בסיס הכללי */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #ffffff;
+  margin: 0;
+  padding: 0;
+  direction: rtl;
+}
+
+/* קונטיינר */
+.container {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 35px 40px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  border: 1px solid #f0f0f0;
+}
+
+/* כותרת H1 */
+h1 {
+  text-align: center;
+  color: #ff7e5f;
+  font-size: 36px;
+  margin-bottom: 12px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* טקסט הקדמה */
+.intro {
+  text-align: center;
+  margin-bottom: 22px;
+  color: #555;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+/* תוויות השדות */
+.form label {
+  display: block;
+  margin-top: 14px;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #ff7e5f;
+  text-align: right;
+}
+
+/* שדות קלט וטקסט ארוך */
+.form input[type="text"],
+.form textarea {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+  font-size: 15px;
+  text-align: right;
+  background-color: #fdfdfd;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form input[type="text"]:focus,
+.form textarea:focus {
+  border-color: #ff7e5f;
+  box-shadow: 0 0 8px rgba(255, 126, 95, 0.35);
+  outline: none;
+}
+
+.form textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+/* שדה קובץ מוסתר */
+.form input[type="file"] {
+  display: none;
+}
+
+/* כפתור ויזואלי קטן ויוקרתי לבחירת קובץ */
+.custom-file-btn {
+  display: inline-block;
+  margin-top: 6px;
+  padding: 6px 14px;
+  width: 80px;
+  height: 25px;
+  background: linear-gradient(135deg, #ff9966, #ffcc99);
+  color: #fff;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  text-align: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+}
+
+.custom-file-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.18);
+  background: linear-gradient(135deg, #feba98, #f8b97b);
+}
+
+/* הצגת שם הקובץ שנבחר */
+.file-name {
+  display: inline-block;
+  margin-left: 10px;
+  font-size: 13px;
+  color: #333;
+  text-align: right;
+  vertical-align: middle;
+}
+
+/* כפתור שליחה עם gradient */
+button[type="submit"] {
+  margin-top: 22px;
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #0078d4, #00aaff);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+}
+
+button[type="submit"]:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+}
+
+/* סטטוס הודעה */
+.status {
+  margin-top: 18px;
+  text-align: center;
+  font-weight: bold;
+  color: #ff7e5f;
+  font-size: 15px;
+}
+
+/* עבור מסכים קטנים */
+@media (max-width: 650px) {
+  .container {
+    margin: 30px 20px;
+    padding: 25px 20px;
+  }
+}
